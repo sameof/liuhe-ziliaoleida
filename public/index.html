@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100d">
+  <title>六合资料雷达</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="brand">六合资料雷达<span>PUBLIC DATA ARCHIVE</span></div><button id="loginBtn">会员登录</button></header>
+<main>
+  <section class="hero"><p class="eyebrow">公开资料归档 · 数据研究</p><h1>让公开信息<br><em>清晰、可查、可追溯</em></h1><p class="sub">记录来源、期数与更新时间。只展示经过核验的归档状态，不提供选号或投注建议。</p></section>
+  <section class="stats"><article><small>系统状态</small><strong id="health">检查中</strong></article><article><small>归档记录</small><strong id="count">—</strong></article><article><small>数据原则</small><strong>来源可追溯</strong></article></section>
+  <section class="panel"><div class="section-head"><div><p class="eyebrow">ARCHIVE</p><h2>最新归档记录</h2></div><button id="refresh">刷新</button></div><div id="records" class="records"><p class="muted">正在读取记录…</p></div></section>
+  <section class="panel notice"><h2>数据与合规说明</h2><p>本平台原型仅用于公开信息归档和统计研究。来源是否属于特定开奖体系、内容是否有效，均须人工核验；未核验内容会明确标记。历史统计不代表未来结果，也不构成投注建议。</p></section>
+</main>
+<footer>© 六合资料雷达 · 资料来源与更新时间以记录页为准</footer>
+<dialog id="authDialog"><form method="dialog" id="authForm"><div class="section-head"><h2>会员登录</h2><button value="cancel" class="close">关闭</button></div><label>邮箱<input id="email" type="email" required autocomplete="email"></label><label>密码<input id="password" type="password" minlength="12" required autocomplete="current-password"></label><div class="actions"><button type="button" id="doLogin">登录</button><button type="button" id="doRegister" class="secondary">注册</button></div><p id="authMsg" class="muted"></p></form></dialog>
+<script src="/app.js"></script>
+</body></html>
