@@ -1,0 +1,15 @@
+name = "liuhe-ziliaoleida"
+main = "src/index.js"
+compatibility_date = "2026-12-23"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "liuhe_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+APP_NAME = "六合资料雷达"
